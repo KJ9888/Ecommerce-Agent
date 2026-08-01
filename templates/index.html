@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E‑Commerce AI Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar / brand strip (optional) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-mark">🛒</div>
+                <div class="logo-text">
+                    <span class="brand">ShopSense</span>
+                    <span class="tagline">AI shopping assistant</span>
+                </div>
+            </div>
+            <div class="hint">
+                <p>Try asking:</p>
+                <ul>
+                    <li>"Show me latest sneakers under $3000"</li>
+                    <li>"i want to purchase product 233"</li>
+                    <li>"Track my last order"</li>
+                    <li>"i want to cancel my order"</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main chat area -->
+        <main class="chat-shell">
+            <header class="chat-header">
+                <div class="chat-title">
+                    <span class="dot online"></span>
+                    <div>
+                        <h1>E‑Commerce AI Agent</h1>
+                        <p>Ask anything about products, orders, or deals.</p>
+                    </div>
+                </div>
+            </header>
+
+            <section id="chat-box" class="chat-box"></section>
+
+            <footer class="input-area">
+                <div class="input-wrapper">
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Search products, compare items, or ask for recommendations..."
+                        autocomplete="off"
+                    />
+                    <button class="send-btn" type="button" onclick="sendMessage()">
+                        <span>Send</span>
+                    </button>
+                </div>
+                <p class="helper-text">
+                    Press Enter to send · AI assistant may take a second to respond
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
